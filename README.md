@@ -10,7 +10,7 @@ Aktuell mit dem Platzhalter **„Klavier To Go“** (2017, UPC 4050215330047).
 
 Der Ordner `wartung/` ist eine **eigenständige** Website, die bis zur Veröffentlichung die ganze Tastonettis-Website ersetzt:
 
-- `index.html` – „Musik-Baustelle“ mit Countdown bis **24.12.2026, 16:21 Uhr** (neues Album, erscheint nur digital, Titel/Songs noch geheim; **kein** Weihnachtsalbum – nur der Erscheinungstag ist Heiligabend). Ist der Termin erreicht, erscheint „Das neue Album ist da!“.
+- `index.html` – „Musik-Baustelle“ mit Countdown bis **24.12.2026, 14:10 Uhr** (neues Album, erscheint nur digital, Titel/Songs noch geheim; **kein** Weihnachtsalbum – nur der Erscheinungstag ist Heiligabend). Ist der Termin erreicht, erscheint „Das neue Album ist da!“.
 - `impressum.html`, `datenschutz.html` – Rechtstexte (Grundlage: neue Tastonettis-Website, angepasst an diese Seite).
 - `css/`, `js/`, `assets/` – alles, was die Seiten brauchen; nichts wird von außerhalb des Ordners geladen.
 
