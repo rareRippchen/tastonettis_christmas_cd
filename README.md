@@ -2,7 +2,7 @@
 
 Statische Landingpage für das neue Album der Tastonettis (`index.html`, ab Veröffentlichung): Logo, Gruß, Albumcover, Streaming-Links und Impressum. Beim Laden liegt die ganze Seite unter einer Schneedecke: Man schiebt sie mit dem Finger (oder der Maus) frei; ab etwa der Hälfte rutscht der Rest ab. Oben rechts lässt sich der Schnee auch überspringen.
 
-**Easter Egg:** Das Handy ist eine Schneekugel (`js/snowglobe.js`): Schütteln wirbelt Schnee auf, er sinkt immer dorthin, wo bei der aktuellen Haltung unten ist (auch kopfüber und quer), sammelt sich am Rand und schmilzt nach einer Weile. Auf dem iPhone fragt iOS nach dem ersten Wischen einmal nach der Erlaubnis für Bewegungsdaten. Die Sensordaten werden nur im Browser ausgewertet und nirgendwohin gesendet.
+**Easter Egg:** Auf Handys und Tablets steht ganz unten „📱 Bitte schütteln“ – das Handy ist eine Schneekugel (`js/snowglobe.js`): Schütteln wirbelt Schnee auf, er sinkt immer dorthin, wo bei der aktuellen Haltung unten ist (auch kopfüber und quer), sammelt sich am Rand und schmilzt nach einer Weile. Auf dem iPhone fragt iOS nach dem ersten Wischen einmal nach der Erlaubnis für Bewegungsdaten. Die Sensordaten werden nur im Browser ausgewertet und nirgendwohin gesendet.
 
 Zeigt das neue Album **„einundzwanzig“** (erscheint am 24.12.2026 um 14:10 Uhr, nur digital). Die Streaming-Links sind vorläufig Such-Links und werden durch die direkten Album-Links ersetzt, sobald sie vorliegen.
 
@@ -53,4 +53,4 @@ python3 scripts/check-external.py
 
 Die Prüfung läuft auch automatisch als GitHub Action bei jedem Push.
 
-Markenlogos der Streamingdienste stammen aus [Simple Icons](https://simpleicons.org/) (CC0); das Amazon-Music-Logo ist der Original-Schriftzug aus Simple Icons 13 in Amazons Markenfarben auf einem abgerundeten Quadrat, Qobuz ist eine vereinfachte Nachzeichnung.
+Markenlogos der Streamingdienste stammen aus [Simple Icons](https://simpleicons.org/) (CC0); das Amazon-Music-Logo ist der Original-Schriftzug aus Simple Icons 13 in Amazons Markenfarben auf einem abgerundeten Quadrat, das Qobuz-Logo ist das offizielle App-Icon von play.qobuz.com (lokal gespeichert).

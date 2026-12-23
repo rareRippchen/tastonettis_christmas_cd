@@ -7,7 +7,7 @@
   <meta name="description" content="„einundzwanzig“ – das neue Album der Tastonettis: sechs neue Titel auf dem „Klavier to go“, ab 24.12.2026 auf eurem Lieblings-Streamingdienst.">
   <meta name="theme-color" content="#f4f7fb" id="theme-color">
   <link rel="icon" href="assets/favicon.ico">
-  <link rel="stylesheet" href="css/style.css?v=12b79069b6">
+  <link rel="stylesheet" href="css/style.css?v=1f5b88d564">
   <script>
     document.documentElement.classList.add("snowed");
     // Notbremse: Kommt das Schnee-Skript nicht hoch (Fehler, nicht geladen), Seite freigeben.
@@ -55,7 +55,7 @@
         <li><a class="service" href="https://listen.tidal.com/search?q=Tastonettis%20einundzwanzig" target="_blank" rel="noopener">
           <img src="assets/icons/tidal.svg" alt="" width="30" height="30"><span>Tidal</span><span class="arrow" aria-hidden="true">→</span></a></li>
         <li><a class="service" href="https://www.qobuz.com/de-de/search?q=Tastonettis%20einundzwanzig" target="_blank" rel="noopener">
-          <img src="assets/icons/qobuz.svg" alt="" width="30" height="30"><span>Qobuz</span><span class="arrow" aria-hidden="true">→</span></a></li>
+          <img src="assets/icons/qobuz.png" alt="" width="30" height="30"><span>Qobuz</span><span class="arrow" aria-hidden="true">→</span></a></li>
       </ul>
     </section>
 
@@ -64,6 +64,8 @@
       <a href="https://tastonettis.de/impressum.php" target="_blank" rel="noopener">Impressum</a>
       <a href="https://tastonettis.de/datenschutz.php" target="_blank" rel="noopener">Datenschutz</a>
     </footer>
+    <!-- Hinweis aufs Easter Egg – nur auf Geräten mit Bewegungssensor sichtbar (js/snowglobe.js). -->
+    <p class="shake-hint" id="shake-hint" hidden><span class="shake-phone" aria-hidden="true">📱</span> Bitte schütteln</p>
   </main>
 
   <!-- Schneedecke über der ganzen Seite: mit dem Finger freischieben. -->
@@ -77,6 +79,6 @@
   <canvas id="snowglobe" aria-hidden="true"></canvas>
 
   <script src="js/snow.js?v=f2b2216d98"></script>
-  <script src="js/snowglobe.js?v=b0788c1133"></script>
+  <script src="js/snowglobe.js?v=b400fb84e9"></script>
 </body>
 </html>

@@ -232,6 +232,18 @@ body {
 .footer a { color: var(--text-muted); font-size: 13px; text-decoration: underline; text-underline-offset: 3px; }
 .footer a:hover { color: var(--text); }
 
+/* Hinweis aufs Schneekugel-Easter-Egg */
+.shake-hint { margin: 18px 0 0; font-size: 13px; color: var(--text-muted); }
+.shake-phone { display: inline-block; animation: shake-wiggle 2.4s ease-in-out infinite; }
+@keyframes shake-wiggle {
+  0%, 70%, 100% { transform: rotate(0); }
+  75% { transform: rotate(-14deg); }
+  80% { transform: rotate(12deg); }
+  85% { transform: rotate(-10deg); }
+  90% { transform: rotate(6deg); }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .service, .service .arrow, .snowcover, .snow-hint { transition: none; }
+  .shake-phone { animation: none; }
 }

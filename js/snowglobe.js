@@ -6,6 +6,10 @@
   "use strict";
 
   if (!("DeviceMotionEvent" in window)) return;
+
+  // Hinweis „Bitte schütteln“ nur dort zeigen, wo man schütteln kann (Handy/Tablet).
+  var hint = document.getElementById("shake-hint");
+  if (hint && window.matchMedia("(pointer: coarse)").matches) hint.hidden = false;
   // Bewusst auch bei „Bewegung reduzieren“ aktiv: Es bewegt sich nur, wenn man selbst schüttelt.
 
   var canvas = document.getElementById("snowglobe");
