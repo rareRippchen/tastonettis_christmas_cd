@@ -53,4 +53,4 @@ python3 scripts/check-external.py
 
 Die Prüfung läuft auch automatisch als GitHub Action bei jedem Push.
 
-Markenlogos der Streamingdienste stammen aus [Simple Icons](https://simpleicons.org/) (CC0); Amazon Music und Qobuz sind vereinfachte Nachzeichnungen.
+Markenlogos der Streamingdienste stammen aus [Simple Icons](https://simpleicons.org/) (CC0); das Amazon-Music-Logo ist der Original-Schriftzug aus Simple Icons 13 in Amazons Markenfarben auf einem abgerundeten Quadrat, Qobuz ist eine vereinfachte Nachzeichnung.
