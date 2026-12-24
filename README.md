@@ -39,7 +39,7 @@ python3 -m http.server 8000
 | Albumcover | Bild nach `assets/` legen und `src` von `.cover` in `index.html` anpassen (derzeit `assets/cover-einundzwanzig.jpg`). |
 | CD-Titel / Interpret | `.title` und `.artist` in `index.html` |
 | Streaming-Links | `href` der Einträge in `.services` (direkte Album-Links) |
-| Impressum / Datenschutz | Links im `<footer>` (`https://tastonettis.de/impressum.php` und `/datenschutz.php`) |
+| Impressum / Datenschutz | Links im `<footer>` (`https://tastonettis.de/impressum.html` und `/datenschutz.html`) |
 
 ## DSGVO
 
